@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 01:38 UTC",
+  "generated_at": "2026-12-20 14:00 UTC",
   "location": "GitHub Actions",
   "regions": [
     "HKG",
@@ -12,11 +12,11 @@
   "top5": [
     {
       "rank": 1,
-      "ip": "172.65.54.136",
-      "latency_ms": 196.29,
+      "ip": "172.65.90.14",
+      "latency_ms": 187.5,
       "loss": 0.0,
       "download_mbps": 0.0,
-      "region": "SIN"
+      "region": "KIX"
     }
   ]
 }
